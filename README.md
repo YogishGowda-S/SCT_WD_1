@@ -2,9 +2,6 @@
 
 A responsive landing page built for **Task 01** of the SkillCraft Technology Web Development Internship.
 
-## 🔗 Live Demo
-[Add your Netlify/GitHub Pages link here after deploying]
-
 ## 📋 Task Requirements
 - Create an interactive navigation menu that changes color/style when scrolled or when hovering over a menu item
 - The navigation menu should have a fixed position and be visible at all times
